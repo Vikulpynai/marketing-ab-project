@@ -19,7 +19,7 @@ from src.config import MODELS_DIR, REPORTS_DIR
 from src.data import load_clean_data
 
 st.set_page_config(
-    page_title="Marketing A/B Testing & Тарегетинг",
+    page_title="Marketing A/B Testing & Таргетинг",
     page_icon="📊",
     layout="wide",
 )
