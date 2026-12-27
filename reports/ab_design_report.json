@@ -1,0 +1,53 @@
+{
+  "baseline_psa_conversion": 0.01785,
+  "mde_table": [
+    {
+      "mde_rel_pct": 2,
+      "n_per_group": 2179950,
+      "days_at_daily_users": 218,
+      "fits_4_weeks": false
+    },
+    {
+      "mde_rel_pct": 5,
+      "n_per_group": 353833,
+      "days_at_daily_users": 36,
+      "fits_4_weeks": false
+    },
+    {
+      "mde_rel_pct": 10,
+      "n_per_group": 90537,
+      "days_at_daily_users": 10,
+      "fits_4_weeks": true
+    },
+    {
+      "mde_rel_pct": 20,
+      "n_per_group": 23656,
+      "days_at_daily_users": 3,
+      "fits_4_weeks": true
+    },
+    {
+      "mde_rel_pct": 30,
+      "n_per_group": 10958,
+      "days_at_daily_users": 2,
+      "fits_4_weeks": true
+    }
+  ],
+  "aa_false_positive_rate": 0.052,
+  "ab_power_table": [
+    {
+      "uplift_pct": 10,
+      "sim_power": 0.108,
+      "analytic_power": 0.101
+    },
+    {
+      "uplift_pct": 20,
+      "sim_power": 0.24,
+      "analytic_power": 0.251
+    },
+    {
+      "uplift_pct": 30,
+      "sim_power": 0.488,
+      "analytic_power": 0.473
+    }
+  ]
+}
