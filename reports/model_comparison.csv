@@ -1,0 +1,6 @@
+model,cv_pr_auc_mean,cv_pr_auc_std,test_pr_auc,test_roc_auc,precision_at_20_pct,recall_at_20_pct,buyers_in_top20,seconds
+HistGradientBoosting,0.1509,0.0031,0.1507,0.8607,9.781,77.5,2301,43.5
+RandomForest,0.1502,0.002,0.1499,0.8607,9.781,77.5,2301,31.6
+LogisticRegression,0.1404,0.0029,0.1408,0.8599,9.777,77.47,2300,13.3
+Простое правило (total_ads),0.129,0.0015,0.1321,0.8579,9.773,77.43,2299,0.1
+DummyClassifier (случайный),0.0252,0.0,0.0252,0.5,2.576,20.41,606,7.9
