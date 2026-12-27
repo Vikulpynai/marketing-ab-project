@@ -1,0 +1,16 @@
+# Виртуальное окружение и кэш Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Исходные данные (> 10 МБ, загружаются отдельно по инструкции из README)
+data/raw/*.csv
+data/raw/*.zip
+
+# Сохранённые модели (воспроизводятся запуском python -m src.train)
+models/*.joblib
+
+# Секреты и локальные переменные
+.env
